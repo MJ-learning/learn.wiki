@@ -208,3 +208,42 @@ PWA — веб-приложения, работающие как нативны�
 `<a href="https://site.com" aria-label="Перейти на главную страницу"><img src="logo.png" alt=""></a>`
 
 # _**Структура и элементы документа**_: 
+
+1. Какой правильный порядок основных тегов в HTML-документе?
+`<!DOCTYPE html>`
+`<html lang="ru">`
+  `<head>`
+    `<!-- Мета-информация о странице -->`
+    `<meta charset="UTF-8">`
+    `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+    `<title>Название страницы</title>`
+    `<meta name="description" content="Описание для SEO">`
+    `<link rel="stylesheet" href="styles.css">`
+    `<link rel="icon" href="favicon.ico">`
+  `</head>`
+  `<body>`
+    `<!-- Весь видимый контент -->`
+    `<header>`
+      `<!-- Шапка сайта -->`
+    `</header>`
+    
+    `<nav>`
+      `<!-- Навигация -->`
+    `</nav>`
+    
+    `<main>`
+      `<!-- Основной контент -->`
+    `</main>`
+    
+    `<aside>`
+      `<!-- Боковая панель -->`
+    `</aside>`
+    
+    `<footer>`
+      `<!-- Подвал -->`
+    `</footer>`
+    
+    `<!-- Скрипты подключаем в конце для быстрой загрузки -->`
+    `<script src="script.js"></script>`
+  `</body>`
+`</html>`
