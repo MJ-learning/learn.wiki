@@ -211,6 +211,7 @@ PWA — веб-приложения, работающие как нативны�
 
 1. Какой правильный порядок основных тегов в HTML-документе?
 <img width="602" height="902" alt="image" src="https://github.com/user-attachments/assets/105e5b3e-92b3-483d-8029-0a04fb1d615b" />
+
 Правила хорошего тона:
 * Всегда указывайте `<!DOCTYPE html>`
 * Используйте `lang="ru"` для правильной локализации
@@ -218,4 +219,68 @@ PWA — веб-приложения, работающие как нативны�
 * `<title>` — обязательный и уникальный для каждой страницы
 * Подключайте CSS в `<head>`, JS — перед `</body>`
 
-2. Что должно быть в <head>?
+2. Что должно быть в `<head>`?
+Содержит метаданные (данные о странице), которые не видны пользователю, но важны для браузеров и поисковых систем:
+* `<meta charset="UTF-8">` - Кодировка 
+* `<title>Мой сайт</title>` - Заголовок вкладки
+* `<meta name="viewport" content="width=device-width, initial-scale=1.0">` - Адаптивность на мобильных
+<img width="831" height="640" alt="image" src="https://github.com/user-attachments/assets/6a7a370e-9447-4103-8518-7fdd6f2026a2" />
+
+3. Что такое `<meta name="viewport">` и для чего он нужен?
+Этот тег управляет тем, как страница отображается на мобильных устройствах. Стандартный шаблон: `<meta name="viewport" content="width=device-width, initial-scale=1.0">`. Без этого тега мобильные браузеры пытаются уместить десктопную версию в маленький экран (масштабируют до 980px), и страница выглядит мелкой. 
+<img width="806" height="325" alt="image" src="https://github.com/user-attachments/assets/df4a8f4f-830c-4c2a-97c0-0d68a8e56e82" />
+<img width="910" height="250" alt="image" src="https://github.com/user-attachments/assets/09a54989-853c-4ce0-bac1-3a84bf87aeea" />
+
+4. В чем разница между <main> и <body>?
+`<body>` — весь контент страницы.
+`<main>` — только основной, уникальный контент.
+
+Что должно быть в `<main>`:
+* Статьи
+* Посты в блоге
+* Описания продуктов
+* Основной контент страницы
+
+Что НЕ должно быть в `<main>`:
+* Навигация (`<nav>`)
+* Сайдбары (`<aside>`)
+* Реклама
+* Подвал (`<footer>`)
+* Повторяющиеся элементы
+
+Почему важен `<main>`:
+* Screen readers могут прыгать прямо к основному контенту
+* Улучшает SEO
+* Упрощает поддержку кода
+
+5. В чем разница между `<em>` и `<i>`?
+<img width="763" height="156" alt="image" src="https://github.com/user-attachments/assets/98b21bfb-d41c-4734-9b6f-099244a92964" />
+<img width="731" height="130" alt="image" src="https://github.com/user-attachments/assets/78514011-f9e0-456d-a55e-579604dae7d8" />
+
+6. В чем разница между `<strong>` и `<b>`?
+<img width="764" height="149" alt="image" src="https://github.com/user-attachments/assets/6c0a22e2-7a4e-4d13-86da-d59caa516bb7" />
+<img width="638" height="127" alt="image" src="https://github.com/user-attachments/assets/d952e2bb-6419-492d-9bb4-a700a27bc400" />
+
+7. Какая разница между `<ol>` и `<ul>`? 
+Оба тега создают списки, но с разным типом маркировки:
+ * Упорядоченный(ol):
+  * 1. Элемент 1
+  * 2. Элемент 2
+  * 3. Элемент 3
+ * Неупорядоченный:
+  * • Элемент 1
+  * • Элемент 2
+  * • Элемент 3
+<img width="565" height="508" alt="image" src="https://github.com/user-attachments/assets/a03cd84c-f8f0-47f1-bd2e-b09f7d0efc2d" />
+
+8. Какая разница между `<div>` и `<span>`?
+<img width="895" height="267" alt="image" src="https://github.com/user-attachments/assets/21379a75-143c-4668-8544-6c10e4fa1d92" />
+Практика:
+* Используйте `<div>` для построения макета страницы
+* Используйте `<span>` для оформления текста внутри параграфов
+* В современных проектах старайтесь заменять `<div>` семантическими тегами
+
+# _**Мультимедиа и встраивание**_:
+
+1. Как вставить аудио на страницу?
+Для вставки аудио используется тег <audio>. 
