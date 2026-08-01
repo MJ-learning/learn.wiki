@@ -210,40 +210,12 @@ PWA — веб-приложения, работающие как нативны�
 # _**Структура и элементы документа**_: 
 
 1. Какой правильный порядок основных тегов в HTML-документе?
-`<!DOCTYPE html>`
-`<html lang="ru">`
-  `<head>`
-    `<!-- Мета-информация о странице -->`
-    `<meta charset="UTF-8">`
-    `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
-    `<title>Название страницы</title>`
-    `<meta name="description" content="Описание для SEO">`
-    `<link rel="stylesheet" href="styles.css">`
-    `<link rel="icon" href="favicon.ico">`
-  `</head>`
-  `<body>`
-    `<!-- Весь видимый контент -->`
-    `<header>`
-      `<!-- Шапка сайта -->`
-    `</header>`
-    
-    `<nav>`
-      `<!-- Навигация -->`
-    `</nav>`
-    
-    `<main>`
-      `<!-- Основной контент -->`
-    `</main>`
-    
-    `<aside>`
-      `<!-- Боковая панель -->`
-    `</aside>`
-    
-    `<footer>`
-      `<!-- Подвал -->`
-    `</footer>`
-    
-    `<!-- Скрипты подключаем в конце для быстрой загрузки -->`
-    `<script src="script.js"></script>`
-  `</body>`
-`</html>`
+<img width="602" height="902" alt="image" src="https://github.com/user-attachments/assets/105e5b3e-92b3-483d-8029-0a04fb1d615b" />
+Правила хорошего тона:
+* Всегда указывайте `<!DOCTYPE html>`
+* Используйте `lang="ru"` для правильной локализации
+* `<meta charset="UTF-8">` — обязательно
+* `<title>` — обязательный и уникальный для каждой страницы
+* Подключайте CSS в `<head>`, JS — перед `</body>`
+
+2. Что должно быть в <head>?
