@@ -35,3 +35,5 @@
 # `Currying (каррирование)`
 <img width="758" height="692" alt="image" src="https://github.com/user-attachments/assets/a4e74399-e77a-4a3a-914e-15d8e274f5fe" />
 
+# Singletone
+<img width="767" height="860" alt="image" src="https://github.com/user-attachments/assets/5cca9cd6-0bf9-4e2e-9476-d7d830092d34" />
