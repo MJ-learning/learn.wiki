@@ -4,59 +4,10 @@
 // - Отфильтровать список картинок, оставив те, которых нет на сервере
 // - Добавить новые картинки на сервер saveImageToServer(url: string)
 // - Картинки должны добавляться в очереди (Одновременно можно добавлять не более 2)
+<img width="451" height="760" alt="image" src="https://github.com/user-attachments/assets/b12f4873-94df-4b7f-b9a1-19be967e8637" />
 
-const mockServerImages = [
-    {
-        "id": 1,
-        "url": "https://example.com/image1.jpg"
-    },
-    {
-        "id": 2,
-        "url": "https://example.com/image2.jpg"
-    },
-    {
-        "id": 3,
-        "url": "https://example.com/image3.jpg"
-    },
-    {
-        "id": 4,
-        "url": "https://example.com/image4.jpg"
-    },
-    {
-        "id": 5,
-        "url": "https://example.com/image5.jpg"
-    },
-    {
-        "id": 6,
-        "url": "https://example.com/image6.jpg"
-    },
-];
-const mockNewImages = [
-    "https://example.com/image5.jpg",
-    "https://example.com/image6.jpg",
-    "https://example.com/image7.jpg",
-    "https://example.com/image8.jpg",
-    "https://example.com/image9.jpg",
-];
+<img width="544" height="494" alt="image" src="https://github.com/user-attachments/assets/cabcfb90-2d09-433a-884e-e0d9156261ee" />
 
-function saveImageToServer(url) {
-    return new Promise(resolve => {
-        setTimeout(() => resolve(url), 1000)
-    })
-}
+<img width="785" height="477" alt="image" src="https://github.com/user-attachments/assets/3c277eb2-39ce-4cd9-aa09-3be0596c1842" />
 
-function getServerImagesApi() {
-    return new Promise(resolve => {
-        setTimeout(() => resolve(mockServerImages), 1000)
-    })
-}
-
-function getNewImagesApi() {
-    return new Promise(resolve => {
-        setTimeout(() => resolve(mockNewImages), 1000)
-    })
-}
-
-function parsingNewImages() {
-  
-}
+<img width="879" height="733" alt="image" src="https://github.com/user-attachments/assets/2073af35-5dad-43d6-9e00-2243c6a11bcf" />
